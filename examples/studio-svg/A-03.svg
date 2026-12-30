@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" stroke-linejoin="round">
+<g id="drawing">
+<text transform="translate(12,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.644444444444444" font-weight="bold" text-anchor="start" fill="#16262D">LUMOS</text>
+<text transform="translate(50,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.291666666666666" font-weight="bold" text-anchor="start" fill="#16262D">Монтаж перегородки</text>
+<text transform="translate(323,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="end" fill="#245D75">1:25</text>
+<text transform="translate(407,15) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="6.7027777777777775" font-weight="bold" text-anchor="end" fill="#16262D">A-03</text>
+<line x1="12" y1="20" x2="408" y2="20" stroke="#16262D" stroke-width="0.48"/>
+<line x1="12" y1="281" x2="408" y2="281" stroke="#16262D" stroke-width="0.38"/>
+<text transform="translate(12,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Мастерская    /    Эскизный проект</text>
+<text transform="translate(154,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#50626A">Учебный пример     /     мм     /     A3</text>
+<text transform="translate(345,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Ред. 01</text>
+<text transform="translate(408,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="end" fill="#16262D">04   /   17</text>
+<polygon points="24.0000,252.0000 32.0000,252.0000 32.0000,44.0000 24.0000,44.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="320.0000,252.0000 328.0000,252.0000 328.0000,44.0000 320.0000,44.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="32.0000,252.0000 68.0000,252.0000 68.0000,244.0000 32.0000,244.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="108.0000,252.0000 320.0000,252.0000 320.0000,244.0000 108.0000,244.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="32.0000,52.0000 56.0000,52.0000 56.0000,44.0000 32.0000,44.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="152.0000,52.0000 200.0000,52.0000 200.0000,44.0000 152.0000,44.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="296.0000,52.0000 320.0000,52.0000 320.0000,44.0000 296.0000,44.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="56.0000,48.8000 152.0000,48.8000 152.0000,47.2000 56.0000,47.2000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.24"/>
+<line x1="104.0" y1="52.0" x2="104.0" y2="44.0" stroke="#16262D" stroke-width="0.5"/>
+<polygon points="200.0000,48.8000 296.0000,48.8000 296.0000,47.2000 200.0000,47.2000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.24"/>
+<line x1="248.0" y1="52.0" x2="248.0" y2="44.0" stroke="#16262D" stroke-width="0.5"/>
+<line x1="68.0" y1="244.0" x2="68.0" y2="204.0" stroke="#245D75" stroke-width="0.44"/>
+<polyline points="108.0000,244.0000 107.9452,241.9066 107.7809,239.8189 107.5075,237.7426 107.1259,235.6835 106.6370,233.6472 106.0423,231.6393 105.3432,229.6653 104.5418,227.7305 103.6403,225.8404 102.6410,224.0000 101.5468,222.2144 100.3607,220.4886 99.0858,218.8272 97.7258,217.2348 96.2843,215.7157 94.7652,214.2742 93.1728,212.9142 91.5114,211.6393 89.7856,210.4532 88.0000,209.3590 86.1596,208.3597 84.2695,207.4582 82.3347,206.6568 80.3607,205.9577 78.3528,205.3630 76.3165,204.8741 74.2574,204.4925 72.1811,204.2191 70.0934,204.0548 68.0000,204.0000" fill="none" stroke="#245D75" stroke-width="0.22"/>
+<polygon points="224.0000,244.0000 228.0000,244.0000 228.0000,152.0000 224.0000,152.0000" fill="#245D75" stroke="#16262D" stroke-width="0.24"/>
+</g>
+<g id="dimensions">
+<line x1="31.0" y1="271.0" x2="321.0" y2="271.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="261.0" x2="32.0" y2="273.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="31.0" y1="272.0" x2="33.0" y2="270.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="320.0" y1="261.0" x2="320.0" y2="273.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="319.0" y1="272.0" x2="321.0" y2="270.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(176.0,269.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">7200</text>
+<line x1="31.0" y1="261.0" x2="321.0" y2="261.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="252.0" x2="32.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="31.0" y1="262.0" x2="33.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="68.0" y1="252.0" x2="68.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="67.0" y1="262.0" x2="69.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="108.0" y1="252.0" x2="108.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="107.0" y1="262.0" x2="109.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="224.0" y1="252.0" x2="224.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="223.0" y1="262.0" x2="225.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="228.0" y1="252.0" x2="228.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="227.0" y1="262.0" x2="229.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="320.0" y1="252.0" x2="320.0" y2="263.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="319.0" y1="262.0" x2="321.0" y2="260.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(50.0,259.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">900</text>
+<text transform="translate(88.0,259.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">1000</text>
+<text transform="translate(166.0,259.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2900</text>
+<line x1="226.0" y1="261.0" x2="233.0" y2="257.4" stroke="#16262D" stroke-width="0.16"/>
+<line x1="233.0" y1="257.4" x2="242.0" y2="257.4" stroke="#16262D" stroke-width="0.16"/>
+<text transform="translate(237.5,256.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">100</text>
+<text transform="translate(274.0,259.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2300</text>
+<line x1="11.8" y1="245.0" x2="11.8" y2="51.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="24.0" y1="244.0" x2="9.8" y2="244.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="10.8" y1="245.0" x2="12.8" y2="243.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="24.0" y1="52.0" x2="9.8" y2="52.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="10.8" y1="53.0" x2="12.8" y2="51.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(10.3,148.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">4800</text>
+<line x1="31.0" y1="35.0" x2="321.0" y2="35.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="44.0" x2="32.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="31.0" y1="36.0" x2="33.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="56.0" y1="44.0" x2="56.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="55.0" y1="36.0" x2="57.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="152.0" y1="44.0" x2="152.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="151.0" y1="36.0" x2="153.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="200.0" y1="44.0" x2="200.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="199.0" y1="36.0" x2="201.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="296.0" y1="44.0" x2="296.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="295.0" y1="36.0" x2="297.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="320.0" y1="44.0" x2="320.0" y2="33.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="319.0" y1="36.0" x2="321.0" y2="34.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(44.0,33.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">600</text>
+<text transform="translate(104.0,33.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2400</text>
+<text transform="translate(176.0,33.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">1200</text>
+<text transform="translate(248.0,33.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2400</text>
+<text transform="translate(308.0,33.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">600</text>
+</g>
+<g id="annotations">
+<line x1="247.0" y1="245.0" x2="247.0" y2="51.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="228.0" y1="244.0" x2="249.0" y2="244.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="246.0" y1="245.0" x2="248.0" y2="243.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="228.0" y1="152.0" x2="249.0" y2="152.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="246.0" y1="153.0" x2="248.0" y2="151.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="228.0" y1="52.0" x2="249.0" y2="52.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="246.0" y1="53.0" x2="248.0" y2="51.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(245.5,198.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2300</text>
+<text transform="translate(245.5,102.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2500</text>
+<text transform="translate(216.8,198.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#245D75">P1</text>
+<line x1="32.0" y1="82.0" x2="320.0" y2="82.0" stroke="#A93F25" stroke-width="0.24" stroke-dasharray="5 2"/>
+<line x1="46.0" y1="82.0" x2="46.0" y2="70.4" stroke="#A93F25" stroke-width="0.4"/>
+<line x1="44.0" y1="74.0" x2="46.0" y2="70.4" stroke="#A93F25" stroke-width="0.35"/>
+<line x1="48.0" y1="74.0" x2="46.0" y2="70.4" stroke="#A93F25" stroke-width="0.35"/>
+<text transform="translate(46.0,67.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="middle" fill="#A93F25">1</text>
+<line x1="306.0" y1="82.0" x2="306.0" y2="70.4" stroke="#A93F25" stroke-width="0.4"/>
+<line x1="304.0" y1="74.0" x2="306.0" y2="70.4" stroke="#A93F25" stroke-width="0.35"/>
+<line x1="308.0" y1="74.0" x2="306.0" y2="70.4" stroke="#A93F25" stroke-width="0.35"/>
+<text transform="translate(306.0,67.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="middle" fill="#A93F25">1</text>
+</g>
+<g id="notes">
+<line x1="342" y1="272" x2="342" y2="28" stroke="#ADB9BA" stroke-width="0.18"/>
+<line x1="349" y1="33" x2="408" y2="33" stroke="#ADB9BA" stroke-width="0.22"/>
+<text transform="translate(349,40) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">01   Новая стена</text>
+<text transform="translate(349,50) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">P1   Показана синим.</text>
+<text transform="translate(349,56) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">Толщина 100 мм.</text>
+<text transform="translate(349,62) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">Высота 2900 мм.</text>
+<line x1="349" y1="85" x2="408" y2="85" stroke="#ADB9BA" stroke-width="0.22"/>
+<text transform="translate(349,92) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">02   Карта A-09M</text>
+<text transform="translate(349,102) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">1   Север</text>
+<text transform="translate(349,108) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">2   Восток</text>
+<text transform="translate(349,114) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">3   Юг</text>
+<text transform="translate(349,120) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">4   Запад</text>
+<line x1="349" y1="137" x2="408" y2="137" stroke="#ADB9BA" stroke-width="0.22"/>
+<text transform="translate(349,144) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">03   Разрез 1-1</text>
+<text transform="translate(349,154) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">Взгляд на север.</text>
+<text transform="translate(349,160) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">См. A-10.</text>
+<line x1="349" y1="189" x2="408" y2="189" stroke="#ADB9BA" stroke-width="0.22"/>
+<text transform="translate(349,196) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">04   Основание</text>
+<text transform="translate(349,206) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">Размеры от чистовых</text>
+<text transform="translate(349,212) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">граней. Ноль высот</text>
+<text transform="translate(349,218) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#16262D">по чистому полу.</text>
+</g>
+</svg>

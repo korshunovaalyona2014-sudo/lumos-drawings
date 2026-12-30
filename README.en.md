@@ -1,44 +1,25 @@
 # LUMOS Drawings
 
-[PDF guide in Russian](docs/LUMOS-Drawings-Guide-RU.pdf)
+A Codex skill for creating architectural and interior drawings from measured surveys, CAD/BIM files, sketches and design briefs. Request a single drawing or a coordinated set with plans, elevations, sections, details and schedules.
 
-[Русский](README.md) · [English skill guide](references/workflow.en.md) · [Sample audit](examples/audit.en.md)
+[Русский](README.md) · [Authoring workflow](references/create.en.md) · [17-sheet workshop PDF](examples/studio.pdf) · [Editable SVG sheets](examples/studio-svg) · [Illustrated guide in Russian](docs/LUMOS-Drawings-Guide-RU.pdf)
 
-A bilingual Codex skill for architects and interior designers reviewing custom furniture drawings. It covers sheet layout, dimensions, door swings, schedules and coordination between plans, elevations, sections and PDFs.
-
-![Before and after. The overall width stays at 1800 mm while bay labels and hinge directions change.](examples/comparison.png)
-
-## Try a complete review
-
-Open the two A3 sheets in the [original](examples/before.pdf) and [corrected](examples/after.pdf) sets. Both totals read 1800 mm. The first version shows 650 and 550 where two bays should each be 600. The centre door also swings the wrong way. The [issue register](examples/audit.en.md) explains the five findings, their consequences and the repeat check.
+[![Workshop cutaway and sheet list](examples/studio.png)](examples/studio.pdf)
 
 ## Install
 
-Download the repository ZIP, extract it and rename the folder containing SKILL.md to `lumos-drawings`. Place it in the project's `.agents/skills/` or your personal `~/.agents/skills/` folder. Keep any existing local version safe. Start a new Codex session and try one of these prompts.
+Download the repository ZIP, extract it and rename the folder containing SKILL.md to `lumos-drawings`. Place it in `.agents/skills/` under your project or `~/.agents/skills/` for all projects. Open a new Codex session and select `$lumos-drawings`. Attach the current sources, brief and an example sheet.
 
-> $lumos-drawings Review examples/before.pdf against three equal 600 mm bays, all hinges on the left. Identify each issue by sheet and view. Leave the sources unchanged.
+> $lumos-drawings Create a drawing set for the attached apartment. Derive demolition and proposed plans from one survey. Separate furniture tags from setting-out dimensions. Draw flooring, ceilings, lighting controls, outlets, plumbing points and keyed wall elevations. Generate schedules, editable sources and an indexed PDF.
 
-> $lumos-drawings Compare these plans and elevations with the door schedule. Check handing, access and finish tags. List missing inputs separately.
+> $lumos-drawings Use a copy of the Revit project. Coordinate grids and levels with the structural reference, create floor and roof plans, elevations and two sections through the stair and entrance. Place the views on the office sheets and export the set.
 
-> $lumos-drawings Correct the dimensions in a copy of the Revit project, re-export the affected sheets and check the new PDF.
+Native RVT or DWG delivery requires authorized access to compatible software. A Revit bridge is not bundled. Engineering calculations and unconfirmed site dimensions remain outside the scope of the example.
 
-The instructions work without Python. Model changes require separate authorized Revit or CAD access. This package contains no Revit add-in or MCP server.
+## Try it locally
 
-## Optional local checks
+The [workshop example](references/generator.md) creates an A3 PDF and editable SVG sheets from [dimensions in millimetres](examples/studio.json). Change a partition and see how quantities update. The Python script is specific to the example layout. Adapt [the drawing primitives](scripts/drawing.py) or use your own project tools for a different geometry.
 
-Use a Python 3.10+ environment and run these commands from the skill folder. The sample PDFs are included.
+## Optional checks
 
-```bash
-python -m pip install -r requirements.txt
-python scripts/audit_pdf.py examples/after.pdf examples/cabinet.json
-python scripts/audit_pdf.py examples/before.pdf examples/cabinet.json
-```
-
-Expect 10 dimension rows, four text regions and zero automatic findings after correction. The original returns four findings and exit code 1. Comparing the swing arcs with the elevation requires a visual review. For a different PDF start with `python scripts/audit_pdf.py drawing.pdf`. Add your own [review profile](references/audit.md) for dimension labels and callouts.
-
-- [Operating guide](references/workflow.en.md) covers design stages, evidence, dimensioning and release checks.
-- [Local search](scripts/search_norms.py) supports PDF and UTF-8 TXT. The 19-entry Russian catalog contains metadata only. Use sources applicable to your jurisdiction.
-- [Sample generator](examples/draw_case.py) uses optional ReportLab 4.4.9 and two local Cyrillic TTF fonts licensed for embedding. Run `python examples/draw_case.py regular.ttf bold.ttf local/sheets` with real font paths and a fresh destination.
-- Run the regression suite with `python -B -m unittest discover -s tests -v`.
-
-Keep project files and private reference libraries outside the repository. The examples are original teaching drawings intended for review practice. No reuse license is attached.
+See the [review workflow](references/workflow.en.md) and [worked review example](examples/audit.en.md). Install the dependencies in requirements.txt and run `python -B -m unittest discover -s tests -v`. Keep private projects outside this public repository.

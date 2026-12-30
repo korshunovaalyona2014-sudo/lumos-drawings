@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" stroke-linejoin="round">
+<g id="drawing">
+<text transform="translate(12,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.644444444444444" font-weight="bold" text-anchor="start" fill="#16262D">LUMOS</text>
+<text transform="translate(50,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.291666666666666" font-weight="bold" text-anchor="start" fill="#16262D">Узел примыкания и фрагмент</text>
+<text transform="translate(323,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="end" fill="#245D75">1:5   /   1:10</text>
+<text transform="translate(407,15) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="6.7027777777777775" font-weight="bold" text-anchor="end" fill="#16262D">A-11</text>
+<line x1="12" y1="20" x2="408" y2="20" stroke="#16262D" stroke-width="0.48"/>
+<line x1="12" y1="281" x2="408" y2="281" stroke="#16262D" stroke-width="0.38"/>
+<text transform="translate(12,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Мастерская    /    Эскизный проект</text>
+<text transform="translate(154,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#50626A">Учебный пример     /     мм     /     A3</text>
+<text transform="translate(345,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Ред. 01</text>
+<text transform="translate(408,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="end" fill="#16262D">16   /   17</text>
+<text transform="translate(32,44) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="4.2333333333333325" font-weight="bold" text-anchor="start" fill="#16262D">01    У1     /     Пол у южной стены     /     A-05     /     1:5</text>
+<polygon points="45.0000,210.0000 85.0000,210.0000 85.0000,76.0000 45.0000,76.0000" fill="#DBDCD7" stroke="#16262D" stroke-width="0.24"/>
+<line x1="45.0" y1="206.0" x2="85.0" y2="166.0" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="199.6" x2="85.0" y2="159.6" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="193.2" x2="85.0" y2="153.2" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="186.8" x2="85.0" y2="146.8" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="180.4" x2="85.0" y2="140.4" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="174.0" x2="85.0" y2="134.0" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="167.6" x2="85.0" y2="127.6" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="161.2" x2="85.0" y2="121.19999999999999" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="154.8" x2="85.0" y2="114.80000000000001" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="148.4" x2="85.0" y2="108.4" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="142.0" x2="85.0" y2="102.0" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="135.6" x2="85.0" y2="95.6" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="129.2" x2="85.0" y2="89.19999999999999" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="122.80000000000001" x2="85.0" y2="82.80000000000001" stroke="#ADB9BA" stroke-width="0.12"/>
+<line x1="45.0" y1="116.4" x2="85.0" y2="76.4" stroke="#ADB9BA" stroke-width="0.12"/>
+<polygon points="85.0000,210.0000 177.0000,210.0000 177.0000,183.0000 85.0000,183.0000" fill="#CCCAC3" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="86.2000,183.0000 177.0000,183.0000 177.0000,180.0000 86.2000,180.0000" fill="#E8CCAB" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="85.0000,180.0000 87.4000,180.0000 87.4000,164.0000 85.0000,164.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<line x1="107.0" y1="181.0" x2="107.0" y2="163.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="87.4" y1="180.0" x2="109.0" y2="180.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="106.0" y1="181.0" x2="108.0" y2="179.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="87.4" y1="164.0" x2="109.0" y2="164.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="106.0" y1="165.0" x2="108.0" y2="163.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(105.5,172.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">80</text>
+<line x1="73.0" y1="104.0" x2="181" y2="86" stroke="#245D75" stroke-width="0.21"/>
+<line x1="181" y1="86" x2="216" y2="86" stroke="#245D75" stroke-width="0.21"/>
+<text transform="translate(181,84) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="bold" text-anchor="start" fill="#16262D">WA    Окраска</text>
+<line x1="87.0" y1="169.0" x2="181" y2="133" stroke="#245D75" stroke-width="0.21"/>
+<line x1="181" y1="133" x2="216" y2="133" stroke="#245D75" stroke-width="0.21"/>
+<text transform="translate(181,131) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="bold" text-anchor="start" fill="#16262D">Плинтус 80</text>
+<line x1="138.0" y1="181.4" x2="181" y2="165" stroke="#245D75" stroke-width="0.21"/>
+<line x1="181" y1="165" x2="216" y2="165" stroke="#245D75" stroke-width="0.21"/>
+<text transform="translate(181,163) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="bold" text-anchor="start" fill="#16262D">FL1    Слой 15</text>
+<line x1="134.0" y1="197.0" x2="181" y2="203" stroke="#245D75" stroke-width="0.21"/>
+<line x1="181" y1="203" x2="216" y2="203" stroke="#245D75" stroke-width="0.21"/>
+<text transform="translate(181,201) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="bold" text-anchor="start" fill="#16262D">Основание</text>
+<text transform="translate(32,241) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="normal" text-anchor="start" fill="#16262D">Эскизный стык. Зазор 6 мм перекрыт плинтусом глубиной 12 мм.</text>
+<text transform="translate(32,250) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="normal" text-anchor="start" fill="#16262D">Состав пола и толщины подтвердить по выбранной системе.</text>
+<text transform="translate(235,44) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="4.2333333333333325" font-weight="bold" text-anchor="start" fill="#16262D">02    Мойка B1     /     A-08     /     1:10</text>
+<polygon points="269.0000,208.0000 329.0000,208.0000 329.0000,118.0000 269.0000,118.0000" fill="#E8CCAB" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="269.0000,122.0000 329.0000,122.0000 329.0000,118.0000 269.0000,118.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="279.0000,137.0000 319.0000,137.0000 319.0000,118.0000 279.0000,118.0000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.24"/>
+<line x1="323.0" y1="118.0" x2="323.0" y2="83.0" stroke="#16262D" stroke-width="0.65"/>
+<line x1="323.0" y1="83.0" x2="309.0" y2="83.0" stroke="#16262D" stroke-width="0.65"/>
+<line x1="329.0" y1="208.0" x2="329.0" y2="63.0" stroke="#16262D" stroke-width="0.6"/>
+<line x1="299.0" y1="148.0" x2="299.0" y2="66.0" stroke="#245D75" stroke-width="0.2" stroke-dasharray="3 1"/>
+<line x1="268.0" y1="66.0" x2="330.0" y2="66.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="269.0" y1="78.0" x2="269.0" y2="64.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="268.0" y1="67.0" x2="270.0" y2="65.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="299.0" y1="78.0" x2="299.0" y2="64.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="298.0" y1="67.0" x2="300.0" y2="65.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="329.0" y1="78.0" x2="329.0" y2="64.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="328.0" y1="67.0" x2="330.0" y2="65.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(284.0,64.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">300</text>
+<text transform="translate(314.0,64.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">300</text>
+<line x1="251.0" y1="209.0" x2="251.0" y2="117.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="269.0" y1="208.0" x2="249.0" y2="208.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="250.0" y1="209.0" x2="252.0" y2="207.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="269.0" y1="118.0" x2="249.0" y2="118.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="250.0" y1="119.0" x2="252.0" y2="117.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(249.5,163.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">900</text>
+<text transform="translate(337,86) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#245D75">Восточная стена</text>
+<text transform="translate(337,125) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">F2    Верх +0,900</text>
+<text transform="translate(235,241) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="normal" text-anchor="start" fill="#16262D">Привязка дана до центра чаши. Габариты прибора условные.</text>
+<text transform="translate(235,250) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="normal" text-anchor="start" fill="#16262D">Проверить сифон и доступ к выводам до заказа.</text>
+</g>
+</svg>

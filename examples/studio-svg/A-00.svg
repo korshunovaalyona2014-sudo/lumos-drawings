@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" stroke-linejoin="round">
+<g id="drawing">
+<text transform="translate(12,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.644444444444444" font-weight="bold" text-anchor="start" fill="#16262D">LUMOS</text>
+<text transform="translate(50,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.291666666666666" font-weight="bold" text-anchor="start" fill="#16262D">Состав проекта</text>
+<text transform="translate(323,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="end" fill="#245D75">Ведомость</text>
+<text transform="translate(407,15) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="6.7027777777777775" font-weight="bold" text-anchor="end" fill="#16262D">A-00</text>
+<line x1="12" y1="20" x2="408" y2="20" stroke="#16262D" stroke-width="0.48"/>
+<line x1="12" y1="281" x2="408" y2="281" stroke="#16262D" stroke-width="0.38"/>
+<text transform="translate(12,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Мастерская    /    Эскизный проект</text>
+<text transform="translate(154,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#50626A">Учебный пример     /     мм     /     A3</text>
+<text transform="translate(345,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Ред. 01</text>
+<text transform="translate(408,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="end" fill="#16262D">01   /   17</text>
+<text transform="translate(16,56) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="12.7" font-weight="bold" text-anchor="start" fill="#16262D">Мастерская</text>
+<text transform="translate(16,71) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="4.58611111111111" font-weight="normal" text-anchor="start" fill="#245D75">Архитектура и интерьер    /    Один уровень</text>
+<polygon points="100.0000,245.2100 222.4000,192.5780 222.4000,190.3680 100.0000,243.0000" fill="#A79884" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="100.0000,245.2100 18.4000,210.1220 18.4000,207.9120 100.0000,243.0000" fill="#D4C1AA" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="100.0000,243.0000 222.4000,190.3680 140.8000,155.2800 18.4000,207.9120" fill="#F1E9DD" stroke="#16262D" stroke-width="0.23"/>
+<line x1="110.2" y1="238.614" x2="28.599999999999994" y2="203.526" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="120.4" y1="234.228" x2="38.8" y2="199.14" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="130.6" y1="229.84199999999998" x2="48.99999999999999" y2="194.754" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="140.8" y1="225.45600000000002" x2="59.199999999999996" y2="190.368" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="151.0" y1="221.07" x2="69.4" y2="185.982" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="161.2" y1="216.684" x2="79.6" y2="181.596" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="171.4" y1="212.298" x2="89.8" y2="177.20999999999998" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="181.60000000000002" y1="207.912" x2="100.0" y2="172.824" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="191.8" y1="203.526" x2="110.2" y2="168.438" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="202.0" y1="199.14" x2="120.4" y2="164.052" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="212.2" y1="194.754" x2="130.6" y2="159.666" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="89.8" y1="238.614" x2="212.2" y2="185.982" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="79.6" y1="234.228" x2="202.0" y2="181.596" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="69.4" y1="229.84199999999998" x2="191.8" y2="177.20999999999998" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="59.199999999999996" y1="225.45600000000002" x2="181.60000000000002" y2="172.824" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="48.99999999999999" y1="221.07" x2="171.4" y2="168.438" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="38.8" y1="216.684" x2="161.2" y2="164.052" stroke="#ADB9BA" stroke-width="0.09"/>
+<line x1="28.599999999999994" y1="212.298" x2="151.0" y2="159.666" stroke="#ADB9BA" stroke-width="0.09"/>
+<polygon points="222.4000,190.3680 225.8000,188.9060 225.8000,134.5060 222.4000,135.9680" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="222.4000,190.3680 137.4000,153.8180 137.4000,99.4180 222.4000,135.9680" fill="#C0C4C1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="222.4000,135.9680 225.8000,134.5060 140.8000,97.9560 137.4000,99.4180" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="130.6000,159.6660 140.8000,155.2800 140.8000,100.8800 130.6000,105.2660" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="130.6000,159.6660 127.2000,158.2040 127.2000,103.8040 130.6000,105.2660" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="130.6000,105.2660 140.8000,100.8800 137.4000,99.4180 127.2000,103.8040" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,177.2100 130.6000,159.6660 130.6000,144.3660 89.8000,161.9100" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,177.2100 86.4000,175.7480 86.4000,160.4480 89.8000,161.9100" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,161.9100 130.6000,144.3660 127.2000,142.9040 86.4000,160.4480" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,161.9100 130.6000,144.3660 130.6000,118.8660 89.8000,136.4100" fill="#C6DADE" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,161.9100 89.4600,161.7638 89.4600,136.2638 89.8000,136.4100" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,136.4100 130.6000,118.8660 130.2600,118.7198 89.4600,136.2638" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="109.9450,153.3207 110.6250,153.0283 110.6250,127.5283 109.9450,127.8207" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="109.9450,153.3207 109.2650,153.0283 109.2650,127.5283 109.9450,127.8207" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="109.9450,127.8207 110.6250,127.5283 109.9450,127.2360 109.2650,127.5283" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,136.4100 130.6000,118.8660 130.6000,105.2660 89.8000,122.8100" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,136.4100 86.4000,134.9480 86.4000,121.3480 89.8000,122.8100" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="89.8000,122.8100 130.6000,105.2660 127.2000,103.8040 86.4000,121.3480" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="69.4000,185.9820 89.8000,177.2100 89.8000,122.8100 69.4000,131.5820" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="69.4000,185.9820 66.0000,184.5200 66.0000,130.1200 69.4000,131.5820" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="69.4000,131.5820 89.8000,122.8100 86.4000,121.3480 66.0000,130.1200" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,203.5260 69.4000,185.9820 69.4000,170.6820 28.6000,188.2260" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,203.5260 25.2000,202.0640 25.2000,186.7640 28.6000,188.2260" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,188.2260 69.4000,170.6820 66.0000,169.2200 25.2000,186.7640" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,188.2260 69.4000,170.6820 69.4000,145.1820 28.6000,162.7260" fill="#C6DADE" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,188.2260 28.2600,188.0798 28.2600,162.5798 28.6000,162.7260" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,162.7260 69.4000,145.1820 69.0600,145.0358 28.2600,162.5798" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="48.7450,179.6368 49.4250,179.3443 49.4250,153.8443 48.7450,154.1368" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="48.7450,179.6368 48.0650,179.3443 48.0650,153.8443 48.7450,154.1368" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="48.7450,154.1368 49.4250,153.8443 48.7450,153.5520 48.0650,153.8443" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,162.7260 69.4000,145.1820 69.4000,131.5820 28.6000,149.1260" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,162.7260 25.2000,161.2640 25.2000,147.6640 28.6000,149.1260" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="28.6000,149.1260 69.4000,131.5820 66.0000,130.1200 25.2000,147.6640" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="18.4000,207.9120 28.6000,203.5260 28.6000,149.1260 18.4000,153.5120" fill="#E8E7E1" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="18.4000,207.9120 15.0000,206.4500 15.0000,152.0500 18.4000,153.5120" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="18.4000,153.5120 28.6000,149.1260 25.2000,147.6640 15.0000,152.0500" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="212.2000,194.7540 222.4000,190.3680 222.4000,175.0680 212.2000,179.4540" fill="#EFF3F2" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="212.2000,194.7540 173.1000,177.9410 173.1000,162.6410 212.2000,179.4540" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="212.2000,179.4540 222.4000,175.0680 183.3000,158.2550 173.1000,162.6410" fill="#E8CCAB" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="195.0300,170.6089 201.8300,167.6849 201.8300,167.4809 195.0300,170.4049" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="195.0300,170.6089 186.8700,167.1001 186.8700,166.8961 195.0300,170.4049" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="195.0300,170.4049 201.8300,167.4809 193.6700,163.9721 186.8700,166.8961" fill="#FFFFFF" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="181.6000,207.9120 183.3000,207.1810 183.3000,157.8810 181.6000,158.6120" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="181.6000,207.9120 142.5000,191.0990 142.5000,141.7990 181.6000,158.6120" fill="#DBDFDD" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="181.6000,158.6120 183.3000,157.8810 144.2000,141.0680 142.5000,141.7990" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="108.6700,206.5962 115.6400,203.5991 115.6400,196.1191 108.6700,199.1162" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="108.6700,206.5962 102.0400,203.7453 102.0400,196.2653 108.6700,199.1162" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="108.6700,199.1162 115.6400,196.1191 109.0100,193.2682 102.0400,196.2653" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="84.1900,196.0698 91.1600,193.0727 91.1600,185.5927 84.1900,188.5898" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="84.1900,196.0698 77.5600,193.2189 77.5600,185.7389 84.1900,188.5898" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="84.1900,188.5898 91.1600,185.5927 84.5300,182.7418 77.5600,185.7389" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="125.6700,199.2862 132.6400,196.2891 132.6400,188.8091 125.6700,191.8062" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="125.6700,199.2862 119.0400,196.4353 119.0400,188.9553 125.6700,191.8062" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="125.6700,191.8062 132.6400,188.8091 126.0100,185.9582 119.0400,188.9553" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="101.1900,188.7598 108.1600,185.7627 108.1600,178.2827 101.1900,181.2798" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="101.1900,188.7598 94.5600,185.9089 94.5600,178.4289 101.1900,181.2798" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="101.1900,181.2798 108.1600,178.2827 101.5300,175.4318 94.5600,178.4289" fill="#245D75" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,204.3301 96.6000,203.9646 96.6000,191.7246 95.7500,192.0901" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,204.3301 94.9000,203.9646 94.9000,191.7246 95.7500,192.0901" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,192.0901 96.6000,191.7246 95.7500,191.3591 94.9000,191.7246" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="83.6800,199.1400 84.5300,198.7745 84.5300,186.5345 83.6800,186.9000" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="83.6800,199.1400 82.8300,198.7745 82.8300,186.5345 83.6800,186.9000" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="83.6800,186.9000 84.5300,186.5345 83.6800,186.1690 82.8300,186.5345" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="126.5200,191.0990 127.3700,190.7335 127.3700,178.4935 126.5200,178.8590" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="126.5200,191.0990 125.6700,190.7335 125.6700,178.4935 126.5200,178.8590" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="126.5200,178.8590 127.3700,178.4935 126.5200,178.1280 125.6700,178.4935" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="114.4500,185.9089 115.3000,185.5434 115.3000,173.3034 114.4500,173.6689" fill="#50626A" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="114.4500,185.9089 113.6000,185.5434 113.6000,173.3034 114.4500,173.6689" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="114.4500,173.6689 115.3000,173.3034 114.4500,172.9379 113.6000,173.3034" fill="#16262D" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,193.1135 129.7500,178.4935 129.7500,177.9835 95.7500,192.6035" fill="#A28B71" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,193.1135 80.4500,186.5345 80.4500,186.0245 95.7500,192.6035" fill="#C3AD90" stroke="#16262D" stroke-width="0.23"/>
+<polygon points="95.7500,192.6035 129.7500,177.9835 114.4500,171.4045 80.4500,186.0245" fill="#E8CCAB" stroke="#16262D" stroke-width="0.23"/>
+<text transform="translate(16,267) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="start" fill="#16262D">Общий вид со снятыми стенами    /    Без масштаба</text>
+<line x1="252" y1="36.0" x2="405" y2="36.0" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,43.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-00</text>
+<text transform="translate(275,43.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Состав проекта</text>
+<text transform="translate(405,43.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">01</text>
+<line x1="252" y1="49.19999999999999" x2="405" y2="49.19999999999999" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,56.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-01</text>
+<text transform="translate(275,56.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Обмерный план</text>
+<text transform="translate(405,56.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">02</text>
+<line x1="252" y1="62.400000000000006" x2="405" y2="62.400000000000006" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,69.4) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-02</text>
+<text transform="translate(275,69.4) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Демонтаж</text>
+<text transform="translate(405,69.4) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">03</text>
+<line x1="252" y1="75.6" x2="405" y2="75.6" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,82.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-03</text>
+<text transform="translate(275,82.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Монтаж перегородки</text>
+<text transform="translate(405,82.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">04</text>
+<line x1="252" y1="88.80000000000001" x2="405" y2="88.80000000000001" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,95.80000000000001) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-04B</text>
+<text transform="translate(275,95.80000000000001) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Мебель с марками</text>
+<text transform="translate(405,95.80000000000001) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">05</text>
+<line x1="252" y1="102.0" x2="405" y2="102.0" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,109.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-04</text>
+<text transform="translate(275,109.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Габариты и привязки мебели</text>
+<text transform="translate(405,109.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">06</text>
+<line x1="252" y1="115.19999999999999" x2="405" y2="115.19999999999999" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,122.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-05</text>
+<text transform="translate(275,122.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">План напольных покрытий</text>
+<text transform="translate(405,122.19999999999999) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">07</text>
+<line x1="252" y1="128.39999999999998" x2="405" y2="128.39999999999998" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,135.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-05B</text>
+<text transform="translate(275,135.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">План плинтусов</text>
+<text transform="translate(405,135.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">08</text>
+<line x1="252" y1="141.6" x2="405" y2="141.6" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,148.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-06</text>
+<text transform="translate(275,148.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Потолок и освещение</text>
+<text transform="translate(405,148.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">09</text>
+<line x1="252" y1="154.8" x2="405" y2="154.8" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,161.8) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-06B</text>
+<text transform="translate(275,161.8) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Группы управления светом</text>
+<text transform="translate(405,161.8) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">10</text>
+<line x1="252" y1="168.0" x2="405" y2="168.0" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,175.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-07</text>
+<text transform="translate(275,175.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Розетки и выключатель</text>
+<text transform="translate(405,175.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">11</text>
+<line x1="252" y1="181.2" x2="405" y2="181.2" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,188.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-08</text>
+<text transform="translate(275,188.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Сантехнические привязки</text>
+<text transform="translate(405,188.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">12</text>
+<line x1="252" y1="194.39999999999998" x2="405" y2="194.39999999999998" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,201.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-09M</text>
+<text transform="translate(275,201.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Маркировка стен и отделка</text>
+<text transform="translate(405,201.39999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">13</text>
+<line x1="252" y1="207.6" x2="405" y2="207.6" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,214.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-09</text>
+<text transform="translate(275,214.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Развёртки стен</text>
+<text transform="translate(405,214.6) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">14</text>
+<line x1="252" y1="220.79999999999998" x2="405" y2="220.79999999999998" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,227.79999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-10</text>
+<text transform="translate(275,227.79999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Разрез и фасад</text>
+<text transform="translate(405,227.79999999999998) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">15</text>
+<line x1="252" y1="234.0" x2="405" y2="234.0" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,241.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-11</text>
+<text transform="translate(275,241.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Узел примыкания и фрагмент</text>
+<text transform="translate(405,241.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">16</text>
+<line x1="252" y1="247.2" x2="405" y2="247.2" stroke="#ADB9BA" stroke-width="0.16"/>
+<text transform="translate(252,254.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="start" fill="#245D75">A-12</text>
+<text transform="translate(275,254.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="normal" text-anchor="start" fill="#16262D">Ведомости</text>
+<text transform="translate(405,254.2) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.704166666666666" font-weight="bold" text-anchor="end" fill="#16262D">17</text>
+</g>
+</svg>

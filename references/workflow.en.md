@@ -1,4 +1,4 @@
-# LUMOS Drawings · English operating guide
+# LUMOS Drawings · Optional review workflow
 
 Use this guide to prepare, revise or audit interior drawings and custom furniture sheets in Revit, CAD or PDF. Answer in the user's language. Keep units, decimal notation, sheet identifiers and drafting conventions consistent with the project.
 

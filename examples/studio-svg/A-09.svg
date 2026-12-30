@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" stroke-linejoin="round">
+<g id="drawing">
+<text transform="translate(12,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.644444444444444" font-weight="bold" text-anchor="start" fill="#16262D">LUMOS</text>
+<text transform="translate(50,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="5.291666666666666" font-weight="bold" text-anchor="start" fill="#16262D">Развёртки стен</text>
+<text transform="translate(323,14) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="end" fill="#245D75">1:50</text>
+<text transform="translate(407,15) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="6.7027777777777775" font-weight="bold" text-anchor="end" fill="#16262D">A-09</text>
+<line x1="12" y1="20" x2="408" y2="20" stroke="#16262D" stroke-width="0.48"/>
+<line x1="12" y1="281" x2="408" y2="281" stroke="#16262D" stroke-width="0.38"/>
+<text transform="translate(12,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Мастерская    /    Эскизный проект</text>
+<text transform="translate(154,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.3513888888888888" font-weight="normal" text-anchor="start" fill="#50626A">Учебный пример     /     мм     /     A3</text>
+<text transform="translate(345,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="start" fill="#16262D">Ред. 01</text>
+<text transform="translate(408,290) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="end" fill="#16262D">14   /   17</text>
+<polygon points="32.0000,132.0000 176.0000,132.0000 176.0000,68.0000 32.0000,68.0000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.4"/>
+<polygon points="44.0000,114.0000 92.0000,114.0000 92.0000,84.0000 44.0000,84.0000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.42"/>
+<polygon points="45.2000,112.8000 90.8000,112.8000 90.8000,85.2000 45.2000,85.2000" fill="#D6E6EB" stroke="#16262D" stroke-width="0.24"/>
+<line x1="68.0" y1="114.0" x2="68.0" y2="84.0" stroke="#16262D" stroke-width="0.7"/>
+<text transform="translate(56.0,99.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.175" font-weight="bold" text-anchor="middle" fill="#16262D">W1</text>
+<polygon points="116.0000,114.0000 164.0000,114.0000 164.0000,84.0000 116.0000,84.0000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.42"/>
+<polygon points="117.2000,112.8000 162.8000,112.8000 162.8000,85.2000 117.2000,85.2000" fill="#D6E6EB" stroke="#16262D" stroke-width="0.24"/>
+<line x1="140.0" y1="114.0" x2="140.0" y2="84.0" stroke="#16262D" stroke-width="0.7"/>
+<text transform="translate(128.0,99.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.175" font-weight="bold" text-anchor="middle" fill="#16262D">W1</text>
+<line x1="32.0" y1="74.0" x2="176.0" y2="74.0" stroke="#245D75" stroke-width="0.36"/>
+<line x1="29.6" y1="132.0" x2="178.4" y2="132.0" stroke="#16262D" stroke-width="0.6"/>
+<line x1="31.0" y1="140.0" x2="177.0" y2="140.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="132.0" x2="32.0" y2="142.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="31.0" y1="141.0" x2="33.0" y2="139.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="176.0" y1="132.0" x2="176.0" y2="142.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="175.0" y1="141.0" x2="177.0" y2="139.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(104.0,138.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">7200</text>
+<line x1="22.0" y1="133.0" x2="22.0" y2="73.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="132.0" x2="20.0" y2="132.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="21.0" y1="133.0" x2="23.0" y2="131.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="32.0" y1="74.0" x2="20.0" y2="74.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="21.0" y1="75.0" x2="23.0" y2="73.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(20.5,103.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2900</text>
+<line x1="14.0" y1="133.0" x2="14.0" y2="67.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="22.0" y1="132.0" x2="12.0" y2="132.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="13.0" y1="133.0" x2="15.0" y2="131.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="22.0" y1="68.0" x2="12.0" y2="68.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="13.0" y1="69.0" x2="15.0" y2="67.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(12.5,100.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">3200</text>
+<text transform="translate(32,54) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="start" fill="#245D75">01    Север     /     WA</text>
+<polygon points="240.0000,132.0000 336.0000,132.0000 336.0000,68.0000 240.0000,68.0000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.4"/>
+<polygon points="290.0000,132.0000 336.0000,132.0000 336.0000,114.0000 290.0000,114.0000" fill="#E8CCAB" stroke="#16262D" stroke-width="0.24"/>
+<line x1="309.0" y1="114.0" x2="309.0" y2="107.0" stroke="#16262D" stroke-width="0.45"/>
+<line x1="309.0" y1="107.0" x2="312.6" y2="107.0" stroke="#16262D" stroke-width="0.45"/>
+<text transform="translate(313.0,124.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">F2</text>
+<line x1="240.0" y1="74.0" x2="336.0" y2="74.0" stroke="#245D75" stroke-width="0.36"/>
+<line x1="237.6" y1="132.0" x2="338.4" y2="132.0" stroke="#16262D" stroke-width="0.6"/>
+<line x1="239.0" y1="140.0" x2="337.0" y2="140.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="240.0" y1="132.0" x2="240.0" y2="142.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="239.0" y1="141.0" x2="241.0" y2="139.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="336.0" y1="132.0" x2="336.0" y2="142.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="335.0" y1="141.0" x2="337.0" y2="139.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(288.0,138.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">4800</text>
+<line x1="230.0" y1="133.0" x2="230.0" y2="73.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="240.0" y1="132.0" x2="228.0" y2="132.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="229.0" y1="133.0" x2="231.0" y2="131.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="240.0" y1="74.0" x2="228.0" y2="74.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="229.0" y1="75.0" x2="231.0" y2="73.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(228.5,103.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2900</text>
+<line x1="222.0" y1="133.0" x2="222.0" y2="67.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="230.0" y1="132.0" x2="220.0" y2="132.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="221.0" y1="133.0" x2="223.0" y2="131.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="230.0" y1="68.0" x2="220.0" y2="68.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="221.0" y1="69.0" x2="223.0" y2="67.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(220.5,100.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">3200</text>
+<text transform="translate(240,54) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="start" fill="#245D75">02    Восток     /     WA</text>
+<polygon points="32.0000,248.0000 176.0000,248.0000 176.0000,184.0000 32.0000,184.0000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.4"/>
+<polygon points="138.0000,248.0000 158.0000,248.0000 158.0000,204.0000 138.0000,204.0000" fill="#E8CCAB" stroke="#16262D" stroke-width="0.45"/>
+<text transform="translate(148.0,226.0) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.175" font-weight="bold" text-anchor="middle" fill="#16262D">D1</text>
+<polygon points="78.0000,248.0000 80.0000,248.0000 80.0000,190.0000 78.0000,190.0000" fill="#16262D" stroke="#16262D" stroke-width="0.24"/>
+<polygon points="111.2000,242.8000 112.8000,242.8000 112.8000,241.2000 111.2000,241.2000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.3"/>
+<polygon points="91.2000,242.8000 92.8000,242.8000 92.8000,241.2000 91.2000,241.2000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.3"/>
+<polygon points="67.2000,242.8000 68.8000,242.8000 68.8000,241.2000 67.2000,241.2000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.3"/>
+<polygon points="134.2000,230.8000 135.8000,230.8000 135.8000,229.2000 134.2000,229.2000" fill="#FFFFFF" stroke="#16262D" stroke-width="0.3"/>
+<line x1="32.0" y1="190.0" x2="176.0" y2="190.0" stroke="#245D75" stroke-width="0.36"/>
+<line x1="29.6" y1="248.0" x2="178.4" y2="248.0" stroke="#16262D" stroke-width="0.6"/>
+<line x1="31.0" y1="256.0" x2="177.0" y2="256.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="248.0" x2="32.0" y2="258.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="31.0" y1="257.0" x2="33.0" y2="255.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="176.0" y1="248.0" x2="176.0" y2="258.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="175.0" y1="257.0" x2="177.0" y2="255.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(104.0,254.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">7200</text>
+<line x1="22.0" y1="249.0" x2="22.0" y2="189.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="32.0" y1="248.0" x2="20.0" y2="248.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="21.0" y1="249.0" x2="23.0" y2="247.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="32.0" y1="190.0" x2="20.0" y2="190.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="21.0" y1="191.0" x2="23.0" y2="189.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(20.5,219.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2900</text>
+<line x1="14.0" y1="249.0" x2="14.0" y2="183.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="22.0" y1="248.0" x2="12.0" y2="248.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="13.0" y1="249.0" x2="15.0" y2="247.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="22.0" y1="184.0" x2="12.0" y2="184.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="13.0" y1="185.0" x2="15.0" y2="183.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(12.5,216.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">3200</text>
+<text transform="translate(32,170) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="start" fill="#245D75">03    Юг     /     WA</text>
+<polygon points="240.0000,248.0000 336.0000,248.0000 336.0000,184.0000 240.0000,184.0000" fill="#EFF3F2" stroke="#16262D" stroke-width="0.4"/>
+<line x1="240.0" y1="190.0" x2="336.0" y2="190.0" stroke="#245D75" stroke-width="0.36"/>
+<line x1="237.6" y1="248.0" x2="338.4" y2="248.0" stroke="#16262D" stroke-width="0.6"/>
+<line x1="239.0" y1="256.0" x2="337.0" y2="256.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="240.0" y1="248.0" x2="240.0" y2="258.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="239.0" y1="257.0" x2="241.0" y2="255.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="336.0" y1="248.0" x2="336.0" y2="258.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="335.0" y1="257.0" x2="337.0" y2="255.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(288.0,254.5) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">4800</text>
+<line x1="230.0" y1="249.0" x2="230.0" y2="189.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="240.0" y1="248.0" x2="228.0" y2="248.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="229.0" y1="249.0" x2="231.0" y2="247.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="240.0" y1="190.0" x2="228.0" y2="190.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="229.0" y1="191.0" x2="231.0" y2="189.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(228.5,219.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">2900</text>
+<line x1="222.0" y1="249.0" x2="222.0" y2="183.0" stroke="#16262D" stroke-width="0.2"/>
+<line x1="230.0" y1="248.0" x2="220.0" y2="248.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="221.0" y1="249.0" x2="223.0" y2="247.0" stroke="#16262D" stroke-width="0.34"/>
+<line x1="230.0" y1="184.0" x2="220.0" y2="184.0" stroke="#50626A" stroke-width="0.13"/>
+<line x1="221.0" y1="185.0" x2="223.0" y2="183.0" stroke="#16262D" stroke-width="0.34"/>
+<text transform="translate(220.5,216.0) rotate(-90)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="bold" text-anchor="middle" fill="#16262D">3200</text>
+<text transform="translate(240,170) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.880555555555555" font-weight="bold" text-anchor="start" fill="#245D75">04    Запад     /     WA</text>
+<text transform="translate(32,273) rotate(0)" font-family="Arial,DejaVu Sans,sans-serif" font-size="3.5277777777777772" font-weight="normal" text-anchor="start" fill="#16262D">Метки стен на A-09M.  Вид из помещения.  Привязки электрики на A-07.  Верх линии F2 на +0,900.</text>
+</g>
+</svg>
