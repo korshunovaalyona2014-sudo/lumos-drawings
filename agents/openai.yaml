@@ -1,0 +1,4 @@
+interface:
+  display_name: "LUMOS Drawings"
+  short_description: "Interior drawing review · Аудит чертежей и размеров"
+  default_prompt: "Используй $lumos-drawings для проверки листов. Сопоставь планы, развёртки и узлы, проверь размерные цепочки и укажи замечания по листам."

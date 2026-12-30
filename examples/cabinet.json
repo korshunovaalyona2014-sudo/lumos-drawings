@@ -1,0 +1,196 @@
+{
+  "pages": 2,
+  "size": [
+    420,
+    297
+  ],
+  "margin": 8,
+  "rows": [
+    {
+      "page": 1,
+      "label": "Bays",
+      "axis": "H",
+      "at": 258,
+      "start": 54,
+      "end": 234,
+      "values": [
+        600,
+        600,
+        600
+      ],
+      "total": 1800,
+      "scale": 10
+    },
+    {
+      "page": 1,
+      "label": "Width",
+      "axis": "H",
+      "at": 268,
+      "start": 54,
+      "end": 234,
+      "values": [
+        1800
+      ],
+      "total": 1800,
+      "scale": 10
+    },
+    {
+      "page": 1,
+      "label": "Base + doors",
+      "axis": "V",
+      "at": 43,
+      "start": 38,
+      "end": 248,
+      "values": [
+        100,
+        2000
+      ],
+      "total": 2100,
+      "scale": 10
+    },
+    {
+      "page": 1,
+      "label": "Height",
+      "axis": "V",
+      "at": 32,
+      "start": 38,
+      "end": 248,
+      "values": [
+        2100
+      ],
+      "total": 2100,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Bays",
+      "axis": "H",
+      "at": 249,
+      "start": 54,
+      "end": 234,
+      "values": [
+        600,
+        600,
+        600
+      ],
+      "total": 1800,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Width",
+      "axis": "H",
+      "at": 259,
+      "start": 54,
+      "end": 234,
+      "values": [
+        1800
+      ],
+      "total": 1800,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Swing + depth",
+      "axis": "V",
+      "at": 42,
+      "start": 119,
+      "end": 239,
+      "values": [
+        600,
+        600
+      ],
+      "total": 1200,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Depth",
+      "axis": "H",
+      "at": 259,
+      "start": 298,
+      "end": 358,
+      "values": [
+        600
+      ],
+      "total": 600,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Levels",
+      "axis": "V",
+      "at": 371,
+      "start": 38,
+      "end": 248,
+      "values": [
+        100,
+        500,
+        500,
+        500,
+        500
+      ],
+      "total": 2100,
+      "scale": 10
+    },
+    {
+      "page": 2,
+      "label": "Height",
+      "axis": "V",
+      "at": 383,
+      "start": 38,
+      "end": 248,
+      "values": [
+        2100
+      ],
+      "total": 2100,
+      "scale": 10
+    }
+  ],
+  "texts": [
+    {
+      "page": 1,
+      "label": "Sheet 1",
+      "box": [
+        370,
+        278,
+        410,
+        294
+      ],
+      "expected": "A-01"
+    },
+    {
+      "page": 2,
+      "label": "Sheet 2",
+      "box": [
+        370,
+        278,
+        410,
+        294
+      ],
+      "expected": "A-02"
+    },
+    {
+      "page": 1,
+      "label": "Plan reference",
+      "box": [
+        224,
+        25,
+        237,
+        35
+      ],
+      "expected": "A-02"
+    },
+    {
+      "page": 2,
+      "label": "Elevation reference",
+      "box": [
+        224,
+        97,
+        237,
+        107
+      ],
+      "expected": "A-01"
+    }
+  ]
+}
