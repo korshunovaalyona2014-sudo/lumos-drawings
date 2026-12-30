@@ -1,5 +1,7 @@
 # LUMOS Drawings
 
+[Инструкция в PDF · 8 страниц](docs/LUMOS-Drawings-Guide-RU.pdf)
+
 [English](README.en.md) · [Инструкции навыка](SKILL.md) · [Пример аудита](examples/audit.ru.md)
 
 Навык для Codex, который помогает оформлять и проверять чертежи интерьеров и заказной мебели. Подходит для эскизных и рабочих комплектов в Revit, CAD и PDF.

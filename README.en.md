@@ -1,5 +1,7 @@
 # LUMOS Drawings
 
+[PDF guide in Russian](docs/LUMOS-Drawings-Guide-RU.pdf)
+
 [Русский](README.md) · [English skill guide](references/workflow.en.md) · [Sample audit](examples/audit.en.md)
 
 A bilingual Codex skill for architects and interior designers reviewing custom furniture drawings. It covers sheet layout, dimensions, door swings, schedules and coordination between plans, elevations, sections and PDFs.
